@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html {
+    font-size: 16px;
+    color: rgba(0, 0, 0, .87);
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    font-weight: 500;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    transition: color .3s;
+}
+header{
+    display: flex;
+    height: 150px;
+    width: 100%;
+    padding: 20px 60px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+header .navigation a{
+    margin: 50px;
+    text-transform: capitalize;
+    color: black; 
+}
+header .navigation a:hover{
+    color: green;
+}
+header img{
+     height: 100px;
+     width: 100px;
+}
+.baniere{
+    height: 500px;
+    background: no-repeat center center / cover url(images/lavage\ de\ main.webp);
+}
